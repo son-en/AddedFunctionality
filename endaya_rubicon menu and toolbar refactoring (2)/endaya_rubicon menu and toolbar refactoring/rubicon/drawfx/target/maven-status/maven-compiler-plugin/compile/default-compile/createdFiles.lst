@@ -1,0 +1,12 @@
+endaya\drawfx\service\MoverService.class
+endaya\drawfx\service\ScalerService.class
+endaya\drawfx\command\CommandService.class
+endaya\drawfx\model\Shape.class
+endaya\drawfx\service\AppService.class
+endaya\drawfx\service\RendererService.class
+endaya\drawfx\ActionCommand.class
+endaya\drawfx\command\Command.class
+endaya\drawfx\model\Drawing.class
+endaya\drawfx\service\ShapeService.class
+endaya\drawfx\ShapeMode.class
+endaya\drawfx\DrawMode.class
